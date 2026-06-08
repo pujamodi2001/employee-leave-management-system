@@ -1,0 +1,1 @@
+create table users(id bigint primary key auto_increment,name varchar(100),email varchar(100));

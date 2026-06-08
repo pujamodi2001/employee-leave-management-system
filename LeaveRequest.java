@@ -1,0 +1,2 @@
+package com.resume.leavems.entity;
+import jakarta.persistence.*; @Entity public class LeaveRequest{@Id @GeneratedValue private Long id; private String startDate; private String endDate; private String reason; private String status;}
